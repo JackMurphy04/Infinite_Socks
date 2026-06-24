@@ -1,0 +1,72 @@
+.landing-page {
+  min-height: 100vh;
+  display: grid;
+  gap: 2rem;
+  align-content: center;
+  padding: 3rem 1.5rem;
+  max-width: 52rem;
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  gap: 1rem;
+  text-align: center;
+}
+
+.sock {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.hero-copy {
+  margin: 0 auto;
+  max-width: 36rem;
+  color: #4b5563;
+}
+
+.options {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.option-card {
+  display: grid;
+  gap: 0.7rem;
+  border-radius: 1rem;
+  border: 1px solid #d1d5db;
+  padding: 1rem;
+  background: white;
+  text-align: left;
+  cursor: pointer;
+  color: #111827;
+}
+
+.option-card span {
+  color: #4b5563;
+}
+
+.option-card.active {
+  border-color: #111827;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.14);
+}
+
+.swatch {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 999px;
+}
+
+.selection {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
